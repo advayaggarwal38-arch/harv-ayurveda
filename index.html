@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HARV Ayurveda | HB A1CARE Syrup – Live Healthy. Live Better.</title>
+<meta name="description" content="HARV Ayurveda – HB A1CARE Syrup, a traditional Ayurvedic herbal formulation with 21 botanical ingredients and purified Shilajit. Distributor, retailer and chemist enquiries welcome.">
+<meta property="og:title" content="HARV Ayurveda – HB A1CARE Syrup">
+<meta property="og:description" content="21 botanicals + purified Shilajit. Ayurveda, yoga, nutrition and lifestyle education. Live Healthy. Live Better.">
+<meta property="og:image" content="logo.png">
+<meta name="theme-color" content="#2f5d2a">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#2f5d2a; --green-d:#1f4220; --green-m:#4a7c3f; --green-l:#dfeadb;
+  --cream:#faf6ec; --cream-d:#f1ead7; --white:#fff; --ink:#1d2b1c; --muted:#5b6b57; --gold:#b8934a;
+  --r:20px; --shadow:0 18px 45px -22px rgba(31,66,32,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,.strip b,.brand,.book{font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.12;color:var(--green-d);font-weight:600}
+h2{font-size:clamp(2rem,4.5vw,3.1rem)}
+h3{font-size:1.5rem}
+.wrap{width:min(1160px,92%);margin:auto}
+section{padding:96px 0;position:relative}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--green-m);font-weight:600;margin-bottom:14px}
+.lead{color:var(--muted);font-size:1.08rem;max-width:640px}
+.center{text-align:center}.center .lead{margin:14px auto 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.97rem;border:2px solid transparent;cursor:pointer;transition:.25s;font-family:inherit}
+.btn-p{background:var(--green);color:#fff;box-shadow:0 10px 24px -10px var(--green-d)}
+.btn-p:hover{background:var(--green-d);transform:translateY(-2px)}
+.btn-o{border-color:var(--green);color:var(--green);background:transparent}
+.btn-o:hover{background:var(--green);color:#fff}
+.btn-w{background:#25d366;color:#fff}.btn-w:hover{background:#1eb957;transform:translateY(-2px)}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(250,246,236,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(47,93,42,.12);transition:.3s}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.5rem;color:var(--green-d);letter-spacing:.06em}
+.brand img{height:46px;width:auto}
+.brand small{display:block;font:600 .55rem Inter;letter-spacing:.3em;color:var(--green-m)}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+nav a.l{font-size:.92rem;font-weight:500;color:var(--ink);position:relative}
+nav a.l::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--green);transition:.25s}
+nav a.l:hover::after{width:100%}
+.burger{display:none;background:none;border:0;cursor:pointer;color:var(--green-d)}
+.burger svg{width:28px;height:28px}
+
+/* hero */
+.hero{padding:140px 0 90px;background:
+  radial-gradient(900px 500px at 85% 10%,rgba(74,124,63,.18),transparent 60%),
+  radial-gradient(700px 500px at 0% 100%,rgba(184,147,74,.14),transparent 60%),var(--cream);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5rem);margin-bottom:20px}
+.hero h1 em{color:var(--green-m);font-style:italic}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:540px;margin-bottom:34px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.badge{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid rgba(47,93,42,.18);padding:8px 16px;border-radius:999px;font-size:.82rem;font-weight:600;color:var(--green-d)}
+.badge svg{width:16px;height:16px;stroke:var(--green-m)}
+.hero-art{position:relative;display:grid;place-items:center;min-height:480px}
+.ring{position:absolute;border-radius:50%;border:1.5px dashed rgba(47,93,42,.3);animation:spin 60s linear infinite}
+.ring.a{width:430px;height:430px}.ring.b{width:320px;height:320px;animation-direction:reverse;border-style:solid;border-color:rgba(47,93,42,.12)}
+.disc{position:absolute;width:380px;height:380px;border-radius:50%;background:linear-gradient(145deg,#e6efdf,#cfe0c6)}
+.hero-art .logo-big{position:relative;width:min(290px,64vw);filter:drop-shadow(0 22px 22px rgba(31,66,32,.25));animation:float 7s ease-in-out infinite}
+.leaf-f{position:absolute;width:60px;opacity:.9;animation:float 6s ease-in-out infinite}
+.lf1{top:40px;left:20px;transform:rotate(-30deg)}.lf2{bottom:50px;right:10px;width:46px;animation-delay:-2s;transform:rotate(40deg)}.lf3{top:90px;right:30px;width:34px;animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* strip */
+.strip{background:var(--green-d);color:#e8f0e3;padding:26px 0}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.strip b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:#fff}
+.strip span{font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+
+/* product */
+.product{background:var(--white)}
+.p-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.bottle-stage{background:linear-gradient(160deg,var(--green-l),#f4efe0);border-radius:36px;padding:40px 20px;display:grid;place-items:center;position:relative;box-shadow:var(--shadow);overflow:hidden}
+.bottle-stage::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.55);top:50%;left:50%;transform:translate(-50%,-50%)}
+.bottle-stage svg{position:relative;width:min(270px,70%);height:auto;filter:drop-shadow(0 26px 22px rgba(31,66,32,.35))}
+.tag{position:absolute;background:#fff;border-radius:14px;padding:10px 16px;font-size:.8rem;font-weight:600;color:var(--green-d);box-shadow:var(--shadow)}
+.tag.t1{top:26px;left:20px}.tag.t2{bottom:30px;right:18px}
+.p-body h2{margin-bottom:14px}
+.p-body .sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:var(--green-m);margin-bottom:18px}
+.p-body p{color:var(--muted);margin-bottom:14px}
+.specs{margin-top:26px;border:1px solid rgba(47,93,42,.16);border-radius:var(--r);overflow:hidden}
+.specs div{display:grid;grid-template-columns:150px 1fr;padding:13px 20px;font-size:.95rem}
+.specs div:nth-child(odd){background:var(--cream)}
+.specs dt{font-weight:600;color:var(--green-d)}
+
+/* ingredients */
+.ing{background:var(--cream)}
+.ing-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px;margin-top:50px}
+.card{background:#fff;border-radius:var(--r);padding:26px 22px;border:1px solid rgba(47,93,42,.1);transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--green-m)}
+.card .ic{width:46px;height:46px;border-radius:14px;background:var(--green-l);display:grid;place-items:center;margin-bottom:16px}
+.card .ic svg{width:24px;height:24px;fill:var(--green-m)}
+.card h4{font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:var(--green-d);font-weight:700}
+.card small{color:var(--muted);font-size:.82rem}
+.card.more{background:var(--green);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.card.more h4{color:#fff}.card.more small{color:#d7e6d1}
+.note{margin-top:30px;text-align:center;color:var(--muted);font-size:.92rem}
+
+/* booklet */
+.booklet{background:linear-gradient(135deg,var(--green-d),var(--green));color:#fff;overflow:hidden}
+.booklet h2{color:#fff}.booklet .eyebrow{color:#cfe3c8}
+.b-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.booklet p{color:#dfeadb;margin-top:16px;max-width:520px}
+.book{width:min(290px,80%);margin:auto;aspect-ratio:3/4;background:var(--cream);border-radius:8px 18px 18px 8px;box-shadow:-10px 18px 40px rgba(0,0,0,.35);padding:34px 28px;color:var(--green-d);position:relative;transform:rotate(4deg);border-left:10px solid var(--gold)}
+.book img{height:70px;margin-bottom:22px}
+.book h3{font-size:1.9rem}.book p{color:var(--muted);font-size:.85rem;margin-top:10px}
+.book .free{position:absolute;right:-14px;top:24px;background:var(--gold);color:#fff;font-weight:700;font-size:.72rem;letter-spacing:.14em;padding:7px 16px;border-radius:6px;transform:rotate(8deg)}
+
+/* approach */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:54px}
+.pillar{background:#fff;border-radius:24px;padding:36px 26px;text-align:center;border:1px solid rgba(47,93,42,.1);transition:.3s}
+.pillar:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.pillar .n{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1rem;font-weight:700;letter-spacing:.2em}
+.pillar .ic{width:70px;height:70px;border-radius:50%;background:var(--green-l);display:grid;place-items:center;margin:14px auto 18px}
+.pillar .ic svg{width:34px;height:34px;stroke:var(--green);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pillar p{color:var(--muted);font-size:.93rem;margin-top:8px}
+
+/* centre */
+.centre{background:var(--white)}
+.c-box{background:linear-gradient(160deg,var(--cream),var(--green-l));border-radius:36px;padding:64px 56px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;position:relative;overflow:hidden;border:1px solid rgba(47,93,42,.14)}
+.soon{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#fff;font-weight:700;letter-spacing:.2em;font-size:.8rem;padding:9px 20px;border-radius:999px;margin-bottom:20px}
+.soon i{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.c-box ul{list-style:none;display:grid;gap:12px}
+.c-box li{display:flex;gap:12px;align-items:center;background:#fff;padding:14px 18px;border-radius:14px;font-weight:500;box-shadow:0 6px 18px -12px rgba(31,66,32,.4)}
+.c-box li svg{color:var(--green-m)}
+
+/* quality */
+.q-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:50px}
+.q{background:#fff;border-radius:var(--r);padding:30px 22px;text-align:center;border:1px solid rgba(47,93,42,.1)}
+.q .seal{width:74px;height:74px;margin:0 auto 16px;border-radius:50%;border:2px solid var(--green);display:grid;place-items:center;color:var(--green);font-weight:700;font-size:.82rem;line-height:1.1;position:relative}
+.q .seal::after{content:"";position:absolute;inset:5px;border-radius:50%;border:1px dashed var(--green-m)}
+.q .seal svg{width:32px;height:32px}
+.q h4{font-size:1.05rem;color:var(--green-d)}.q p{font-size:.86rem;color:var(--muted);margin-top:6px}
+
+/* enquiry */
+.enq{background:var(--green-d);color:#fff}
+.enq h2{color:#fff}.enq .eyebrow{color:#cfe3c8}.enq .lead{color:#cfe0c8}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:48px 0}
+.role{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:30px;transition:.3s}
+.role:hover{background:rgba(255,255,255,.13);transform:translateY(-5px)}
+.role h3{color:#fff;margin-bottom:8px}.role p{color:#cfe0c8;font-size:.93rem;margin-bottom:22px}
+.role .btn{background:#fff;color:var(--green-d);width:100%;justify-content:center;font-size:.9rem}
+.role .btn:hover{background:var(--cream-d)}
+.who{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:56px}
+.who span{background:rgba(255,255,255,.1);padding:7px 16px;border-radius:999px;font-size:.84rem}
+.e-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px}
+.contact-list{display:grid;gap:16px;align-content:start}
+.ct{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.07);padding:18px 22px;border-radius:16px;transition:.25s}
+.ct:hover{background:rgba(255,255,255,.14)}
+.ct .ic{width:46px;height:46px;border-radius:50%;background:var(--cream);color:var(--green-d);display:grid;place-items:center;flex:none}
+.ct small{display:block;color:#bcd2b4;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase}
+.ct b{font-weight:600}
+form{background:#fff;color:var(--ink);border-radius:28px;padding:36px;display:grid;gap:16px;grid-template-columns:1fr 1fr}
+form h3{grid-column:1/-1}
+form .full{grid-column:1/-1}
+label{font-size:.82rem;font-weight:600;color:var(--green-d);display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 15px;border:1.5px solid #d9e2d5;border-radius:12px;background:var(--cream);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green);background:#fff}
+textarea{min-height:100px;resize:vertical}
+.fbtns{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px}
+.fbtns .btn{flex:1;justify-content:center;min-width:180px}
+.fnote{grid-column:1/-1;font-size:.78rem;color:var(--muted)}
+
+footer{background:#142e15;color:#b9ceb2;padding:56px 0 30px;font-size:.9rem}
+.f-top{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:center;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.12)}
+.f-top img{height:64px;background:var(--cream);padding:8px 14px;border-radius:12px}
+.f-links{display:flex;gap:24px;flex-wrap:wrap}
+.f-links a:hover{color:#fff}
+.disc-t{margin-top:26px;font-size:.78rem;line-height:1.7;opacity:.8}
+.copy{margin-top:16px;font-size:.8rem;opacity:.7}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;gap:12px}
+.fab a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 12px 26px -8px rgba(0,0,0,.45);transition:.25s}
+.fab a:hover{transform:scale(1.1)}
+.fab .w{background:#25d366}.fab .t{background:var(--green)}
+.fab svg{width:26px;height:26px}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+  section{padding:70px 0}
+  .hero-grid,.p-grid,.b-grid,.c-box,.e-grid{grid-template-columns:1fr}
+  .hero{padding-top:110px}.hero-art{min-height:380px;order:-1}
+  .ring.a{width:340px;height:340px}.disc{width:300px;height:300px}.ring.b{width:250px;height:250px}
+  .pillars,.q-grid{grid-template-columns:repeat(2,1fr)}
+  .roles{grid-template-columns:1fr}
+  .strip .wrap{grid-template-columns:repeat(2,1fr)}
+  .c-box{padding:40px 26px}
+  .burger{display:block}
+  nav ul{position:absolute;top:72px;left:0;right:0;background:var(--cream);flex-direction:column;padding:22px 0 28px;gap:18px;border-bottom:1px solid rgba(47,93,42,.15);display:none}
+  nav ul.open{display:flex}
+}
+@media(max-width:560px){
+  .fab{right:12px;bottom:12px;gap:10px}.fab a{width:46px;height:46px}.fab svg{width:22px;height:22px}
+  .pillars,.q-grid{grid-template-columns:1fr}
+  form{grid-template-columns:1fr;padding:26px 20px}
+  .specs div{grid-template-columns:1fr;gap:2px}
+  .brand small{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand"><img src="leaf.png" alt=""><span>HARV<small>AYURVEDA</small></span></a>
+    <nav>
+      <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <ul id="menu">
+        <li><a class="l" href="#product">HB A1CARE</a></li>
+        <li><a class="l" href="#ingredients">Ingredients</a></li>
+        <li><a class="l" href="#approach">Our Approach</a></li>
+        <li><a class="l" href="#centre">Wellness Centre</a></li>
+        <li><a class="l" href="#quality">Quality</a></li>
+        <li><a class="btn btn-p" style="padding:10px 22px" href="#enquiry">Business Enquiry</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Ayurveda · Yoga · Nutrition · Wellness</span>
+      <h1>Live Healthy.<br><em>Live Better.</em></h1>
+      <p>HARV Ayurveda brings together traditional Ayurvedic knowledge, yoga, nutrition and lifestyle education – beginning with our flagship formulation, <b>HB A1CARE Syrup</b>.</p>
+      <div class="cta">
+        <a href="#product" class="btn btn-p">Discover HB A1CARE
+          <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#enquiry" class="btn btn-o">Distributor / Retailer Enquiry</a>
+      </div>
+      <div class="badges">
+        <span class="badge"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>ISO 9001:2015</span>
+        <span class="badge"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>WHO-GMP</span>
+        <span class="badge"><svg class="i" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-6 7-9 16-9 0 9-3 16-9 16z"/><path d="M4 21c3-6 6-9 10-11"/></svg>Herbal Formulation</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="disc"></div><div class="ring a"></div><div class="ring b"></div>
+      <img class="leaf-f lf1" src="leaf.png" alt=""><img class="leaf-f lf2" src="leaf.png" alt=""><img class="leaf-f lf3" src="leaf.png" alt="">
+      <img class="logo-big" src="logo.png" alt="HARV Ayurveda – Organic | Wellness logo">
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>21</b><span>Botanical Ingredients</span></div>
+    <div><b>+ Shilajit</b><span>Purified</span></div>
+    <div><b>500 ml</b><span>Net Quantity</span></div>
+    <div><b>Free</b><span>Yoga &amp; Nutrition Booklet</span></div>
+  </div>
+</div>
+
+<!-- PRODUCT -->
+<section class="product" id="product">
+  <div class="wrap p-grid">
+    <div class="bottle-stage rv">
+      <span class="tag t1">Ayurvedic Herbal Formulation</span>
+      <svg viewBox="0 0 220 430" aria-label="HB A1CARE Syrup 500 ml bottle illustration">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#14301a"/><stop offset=".35" stop-color="#2f5d2a"/><stop offset=".55" stop-color="#3f7a39"/><stop offset="1" stop-color="#173a1d"/></linearGradient>
+          <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#cfa75a"/><stop offset=".5" stop-color="#f1d58e"/><stop offset="1" stop-color="#b8934a"/></linearGradient>
+        </defs>
+        <rect x="78" y="14" width="64" height="44" rx="8" fill="url(#g2)"/>
+        <g stroke="#a47f38" stroke-width="2" opacity=".6"><path d="M90 18v36M100 18v36M110 18v36M120 18v36M130 18v36"/></g>
+        <rect x="86" y="58" width="48" height="26" fill="url(#g1)"/>
+        <path d="M86 84C86 104 24 112 24 150v246c0 16 14 28 30 28h112c16 0 30-12 30-28V150c0-38-62-46-62-66z" fill="url(#g1)"/>
+        <path d="M44 140c0-14 6-24 20-30" stroke="#fff" stroke-opacity=".25" stroke-width="6" stroke-linecap="round" fill="none"/>
+        <path d="M40 160v220" stroke="#fff" stroke-opacity=".18" stroke-width="7" stroke-linecap="round"/>
+        <rect x="30" y="176" width="160" height="186" rx="10" fill="#faf6ec"/>
+        <rect x="30" y="176" width="160" height="12" rx="6" fill="#2f5d2a"/>
+        <rect x="30" y="350" width="160" height="12" rx="6" fill="#2f5d2a"/>
+        <image href="leaf.png" x="80" y="192" width="60" height="54" preserveAspectRatio="xMidYMid meet"/>
+        <text x="110" y="268" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700" font-size="26" fill="#1f4220" letter-spacing="3">HARV</text>
+        <text x="110" y="282" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="6.5" fill="#4a7c3f" letter-spacing="3.4">AYURVEDA</text>
+        <line x1="50" y1="292" x2="170" y2="292" stroke="#b8934a" stroke-width="1"/>
+        <text x="110" y="316" text-anchor="middle" style="font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1" font-family="Cormorant Garamond,serif" font-weight="700" font-size="22" fill="#2f5d2a">HB A1CARE</text>
+        <text x="110" y="331" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="7.5" fill="#1f4220" letter-spacing="2">HERBAL SYRUP</text>
+        <text x="110" y="344" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.5" fill="#5b6b57">21 Botanicals + Purified Shilajit · 500 ml</text>
+      </svg>
+      <span class="tag t2">+ Free Yoga &amp; Nutrition Booklet</span>
+    </div>
+    <div class="p-body rv">
+      <span class="eyebrow">Our Flagship Product</span>
+      <h2>HB A1CARE Syrup</h2>
+      <div class="sub">A Thoughtful Blend of Ayurvedic Ingredients</div>
+      <p>Introducing HB A1CARE by HARV Ayurveda – a traditional Ayurvedic herbal formulation featuring a blend of <b>21 botanical ingredients and purified Shilajit</b>, developed for people interested in Ayurvedic wellness and blood sugar management.</p>
+      <p>Inspired by traditional Ayurvedic knowledge, it brings together carefully selected ingredients such as Karela, Jamun, Methi, Gudmar, Vijaysar, Giloy, Neem and many other botanicals – each included as part of a comprehensive Ayurvedic formulation.</p>
+      <dl class="specs">
+        <div><dt>Brand</dt><dd>HARV Ayurveda</dd></div>
+        <div><dt>Product</dt><dd>HB A1CARE Syrup</dd></div>
+        <div><dt>Category</dt><dd>Ayurvedic Herbal Formulation</dd></div>
+        <div><dt>Net Quantity</dt><dd>500 ml</dd></div>
+        <div><dt>Formulation</dt><dd>21 botanical ingredients + purified Shilajit</dd></div>
+        <div><dt>Complimentary</dt><dd>Yoga &amp; Nutrition Booklet with every bottle</dd></div>
+      </dl>
+      <div class="cta" style="margin-top:28px">
+        <a class="btn btn-w" target="_blank" rel="noopener" href="https://wa.me/917011492692?text=Hello%20HARV%20Ayurveda%2C%20I%20would%20like%20to%20know%20more%20about%20HB%20A1CARE%20Syrup.">
+          <svg class="i" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>Enquire on WhatsApp</a>
+        <a class="btn btn-o" href="tel:+917011492692"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section class="ing" id="ingredients">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">The Formulation</span>
+      <h2>The Goodness of 21 Ayurvedic Ingredients</h2>
+      <p class="lead">A diverse combination of traditional Ayurvedic botanicals, including:</p>
+    </div>
+    <div class="ing-grid" id="ingGrid"></div>
+    <p class="note rv">Each ingredient is included as part of a comprehensive Ayurvedic formulation. Refer to the product label for the complete ingredient list.</p>
+  </div>
+</section>
+
+<!-- BOOKLET -->
+<section class="booklet">
+  <div class="wrap b-grid">
+    <div class="rv">
+      <span class="eyebrow">More Than a Product</span>
+      <h2>A Wellness Approach in Every Bottle</h2>
+      <p>At HARV Ayurveda, we believe that wellness extends beyond a single product. That's why every bottle of HB A1CARE comes with a <b>complimentary Yoga &amp; Nutrition booklet</b>, introducing readers to simple yoga practices and nutritional awareness.</p>
+      <p>Our vision is to bring Ayurveda, yoga, nutrition and professional healthcare together through our upcoming HARV Wellness Centre.</p>
+    </div>
+    <div class="rv">
+      <div class="book">
+        <span class="free">COMPLIMENTARY</span>
+        <img src="leaf.png" alt="">
+        <h3>Yoga &amp; Nutrition</h3>
+        <p>Simple yoga practices and nutritional awareness – included with every bottle of HB A1CARE.</p>
+        <p style="margin-top:28px;font-weight:600;color:var(--green)">HARV Ayurveda</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Our Holistic Approach</span>
+      <h2>Wellness Goes Beyond Medicine</h2>
+      <p class="lead">Four important elements, one healthier way of living.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar rv"><span class="n">01</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-6 7-9 16-9 0 9-3 16-9 16z"/><path d="M4 21c3-6 6-9 10-11"/></svg></div><h3>Ayurveda</h3><p>Traditional Ayurvedic knowledge.</p></div>
+      <div class="pillar rv"><span class="n">02</span><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v5M5 10l7 2 7-2M12 12l-4 8M12 12l4 8"/></svg></div><h3>Yoga</h3><p>Encouraging an active and healthier lifestyle.</p></div>
+      <div class="pillar rv"><span class="n">03</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 7c-2-3-7-2-7 3 0 5 4 10 7 10s7-5 7-10c0-5-5-6-7-3z"/><path d="M12 7c0-2 1-3 3-4"/></svg></div><h3>Nutrition</h3><p>Promoting healthy dietary habits.</p></div>
+      <div class="pillar rv"><span class="n">04</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 6c3-1 6-1 9 1 3-2 6-2 9-1v13c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 7v13"/></svg></div><h3>Lifestyle Education</h3><p>Creating awareness about diabetes care and overall wellness.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CENTRE -->
+<section class="centre" id="centre">
+  <div class="wrap">
+    <div class="c-box rv">
+      <div>
+        <span class="soon"><i></i>COMING SOON · DELHI</span>
+        <h2>HARV Wellness Centre</h2>
+        <p class="lead" style="margin-top:16px">We are planning to establish a wellness centre in Delhi to provide a more comprehensive wellness experience – a place where people can access Ayurvedic wellness products alongside professional guidance and healthy lifestyle practices.</p>
+        <a href="https://wa.me/917011492692?text=Hello%20HARV%20Ayurveda%2C%20please%20keep%20me%20updated%20about%20the%20HARV%20Wellness%20Centre." target="_blank" rel="noopener" class="btn btn-p" style="margin-top:26px">Get Launch Updates</a>
+      </div>
+      <ul>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 3v6a4 4 0 0 0 8 0V3M9 13v3a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="12" r="2"/></svg>Professional doctor consultations</li>
+        <li><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Online consultations</li>
+        <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v5M5 10l7 2 7-2M12 12l-4 8M12 12l4 8"/></svg>Yoga guidance</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M12 7c-2-3-7-2-7 3 0 5 4 10 7 10s7-5 7-10c0-5-5-6-7-3z"/></svg>Nutrition and dietary guidance</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M3 6c3-1 6-1 9 1 3-2 6-2 9-1v13c-3-1-6-1-9 1-3-2-6-2-9-1z"/></svg>Lifestyle and wellness education</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- QUALITY -->
+<section id="quality">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Quality &amp; Manufacturing Standards</span>
+      <h2>Made With Care, Made to Standard</h2>
+    </div>
+    <div class="q-grid">
+      <div class="q rv"><div class="seal">ISO<br>9001</div><h4>ISO 9001:2015</h4><p>Quality Management System</p></div>
+      <div class="q rv"><div class="seal">WHO<br>GMP</div><h4>WHO-GMP</h4><p>Good Manufacturing Practices</p></div>
+      <div class="q rv"><div class="seal"><svg class="i" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-6 7-9 16-9 0 9-3 16-9 16z"/><path d="M4 21c3-6 6-9 10-11"/></svg></div><h4>Herbal Formulation</h4><p>Traditional Ayurvedic botanicals</p></div>
+      <div class="q rv"><div class="seal"><svg class="i" viewBox="0 0 24 24"><path d="M7 4l3 5H4zM17 4l3 5M14 20l-3-5h7zM5 15l-2 4h5M20 9l-3 5"/></svg></div><h4>Recyclable Packaging</h4><p>Designed with the planet in mind</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section class="enq" id="enquiry">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Business Enquiries</span>
+      <h2>Let's Grow Together</h2>
+      <p class="lead">Partner with HARV Ayurveda to bring HB A1CARE to your customers.</p>
+    </div>
+    <div class="roles">
+      <div class="role rv"><h3>Distributors</h3><p>Distribution partnerships, pricing and territory details for Ayurvedic distributors, stockists and wholesalers.</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/917011492692?text=Hello%20HARV%20Ayurveda%2C%20I%20am%20a%20DISTRIBUTOR%20and%20would%20like%20to%20enquire%20about%20HB%20A1CARE%20Syrup.">Distributor Enquiry →</a></div>
+      <div class="role rv"><h3>Retailers</h3><p>Stock HB A1CARE in your Ayurvedic or wellness store and offer your customers a complete wellness approach.</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/917011492692?text=Hello%20HARV%20Ayurveda%2C%20I%20am%20a%20RETAILER%20and%20would%20like%20to%20enquire%20about%20HB%20A1CARE%20Syrup.">Retailer Enquiry →</a></div>
+      <div class="role rv"><h3>Chemists</h3><p>Chemists and pharmacy owners – get product information, packaging details and availability.</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/917011492692?text=Hello%20HARV%20Ayurveda%2C%20I%20am%20a%20CHEMIST%20and%20would%20like%20to%20enquire%20about%20HB%20A1CARE%20Syrup.">Chemist Enquiry →</a></div>
+    </div>
+    <div class="who rv"><span>Ayurvedic distributors</span><span>Stockists &amp; wholesalers</span><span>Chemists &amp; pharmacy owners</span><span>Ayurvedic retailers</span><span>Individual customers</span></div>
+
+    <div class="e-grid">
+      <div class="contact-list rv">
+        <h3 style="color:#fff">Get in touch</h3>
+        <a class="ct" target="_blank" rel="noopener" href="https://wa.me/917011492692"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></div><div><small>WhatsApp</small><b>+91 70114 92692</b></div></a>
+        <a class="ct" href="tel:+917011492692"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><small>Phone</small><b>+91 70114 92692</b></div></a>
+        <a class="ct" href="mailto:harvayurveda@gmail.com"><div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div><small>Email</small><b>harvayurveda@gmail.com</b></div></a>
+        <a class="ct" target="_blank" rel="noopener" href="https://instagram.com/harv_ayurveda"><div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></div><div><small>Instagram</small><b>@harv_ayurveda</b></div></a>
+      </div>
+
+      <form class="rv" id="enqForm" onsubmit="return false">
+        <h3>Send an Enquiry</h3>
+        <label>Your Name<input id="fn" required placeholder="Full name"></label>
+        <label>Phone<input id="fp" type="tel" required placeholder="Mobile number"></label>
+        <label>I am a<select id="fr"><option>Distributor</option><option>Stockist / Wholesaler</option><option>Retailer</option><option>Chemist / Pharmacy owner</option><option>Individual customer</option></select></label>
+        <label>City<input id="fc" placeholder="Your city"></label>
+        <label class="full">Message<textarea id="fm" placeholder="Tell us what you need – quantity, area, questions…"></textarea></label>
+        <div class="fbtns">
+          <button class="btn btn-w" type="button" onclick="send('wa')">Send on WhatsApp</button>
+          <button class="btn btn-p" type="button" onclick="send('mail')">Send by Email</button>
+        </div>
+        <p class="fnote">Your enquiry opens in WhatsApp or your email app, pre-filled, so you can review it before sending.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <img src="logo.png" alt="HARV Ayurveda">
+      <div class="f-links"><a href="#product">HB A1CARE</a><a href="#approach">Approach</a><a href="#centre">Wellness Centre</a><a href="#quality">Quality</a><a href="#enquiry">Enquiries</a></div>
+    </div>
+    <p class="disc-t"><b>Disclaimer:</b> HB A1CARE is a traditional Ayurvedic herbal formulation. It is not intended to diagnose, treat, cure or prevent any disease and is not a substitute for medical advice or prescribed medication. Please consult a qualified healthcare professional before use, especially if you are on medication, pregnant or nursing. Always follow the directions on the product label.</p>
+    <p class="copy">© <span id="yr"></span> HARV Ayurveda · Live Healthy. Live Better.</p>
+  </div>
+</footer>
+
+<div class="fab">
+  <a class="t" href="tel:+917011492692" aria-label="Call"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <a class="w" target="_blank" rel="noopener" href="https://wa.me/917011492692?text=Hello%20HARV%20Ayurveda" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a>
+</div>
+
+<script>
+const ings=[["Karela","Bitter gourd"],["Jamun","Indian blackberry"],["Methi","Fenugreek"],["Gudmar","Gymnema"],["Vijaysar","Indian kino"],["Giloy","Guduchi"],["Neem","Azadirachta"],["Daruharidra","Indian barberry"],["Punarnava","Boerhavia"],["Triphala","Three-fruit blend"],["Shilajit","Purified"]];
+const leaf='<svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-6 7-9 16-9 0 9-3 16-9 16z"/></svg>';
+document.getElementById('ingGrid').innerHTML=ings.map(i=>`<div class="card rv"><div class="ic">${leaf}</div><h4>${i[0]}</h4><small>${i[1]}</small></div>`).join('')+
+ `<div class="card more rv"><h4>& more</h4><small>Other carefully selected botanicals to complete the 21-ingredient blend</small></div>`;
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+function send(mode){
+  const g=id=>document.getElementById(id).value.trim();
+  if(!g('fn')||!g('fp')){alert('Please enter your name and phone number.');return}
+  const t=`Hello HARV Ayurveda,\nName: ${g('fn')}\nPhone: ${g('fp')}\nI am a: ${g('fr')}\nCity: ${g('fc')}\nMessage: ${g('fm')}\n\n(Enquiry about HB A1CARE Syrup)`;
+  if(mode==='wa')window.open('https://wa.me/917011492692?text='+encodeURIComponent(t),'_blank');
+  else location.href='mailto:harvayurveda@gmail.com?subject='+encodeURIComponent('Business Enquiry – HB A1CARE ('+g('fr')+')')+'&body='+encodeURIComponent(t);
+}
+</script>
+</body>
+</html>
