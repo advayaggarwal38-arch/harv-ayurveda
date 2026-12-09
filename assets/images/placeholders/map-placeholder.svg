@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 380" role="img" aria-label="Map placeholder">
+  <rect width="500" height="380" fill="#dfeadb"/>
+  <g stroke="#bcd2b4" stroke-width="1">
+    <path d="M0 60H500M0 140H500M0 220H500M0 300H500M60 0V380M160 0V380M260 0V380M360 0V380M460 0V380" opacity=".5"/>
+  </g>
+  <circle cx="250" cy="170" r="70" fill="#cfe0c6"/>
+  <path d="M250 110c-28 0-50 22-50 50 0 36 50 90 50 90s50-54 50-90c0-28-22-50-50-50z" fill="#2f5d2a"/>
+  <circle cx="250" cy="158" r="18" fill="#faf6ec"/>
+  <text x="250" y="320" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="16" fill="#1f4220">Map / location coming soon</text>
+  <text x="250" y="344" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#5c6b57">Replace with an embedded map once the HARV Wellness Centre address is confirmed</text>
+</svg>
